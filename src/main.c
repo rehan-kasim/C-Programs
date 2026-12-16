@@ -3,18 +3,15 @@
 
 int main(){
 
-    int age;
-    char name[25];
+    const double PI = 3.14159;
+    double radius;
 
-    printf("Enter Your Name (max 25 char) : ");
-    scanf("%s", &name);
+    printf("Enter the Radius Of The Circle : ");
+    scanf_s("%lf",&radius);
     
-    printf("Enter Your Age : ");
-    scanf("%d", &age);
+    double circumference = radius * 2 * PI;
 
-    printf("Your Name is %s and", name);
-    printf("You Are %d Year Old" , age);
-
+    printf("The Circumference of the Circle With Radius %.2lf is %.2lf",radius,circumference);
     
     return 0;
 }

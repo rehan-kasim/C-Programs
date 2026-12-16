@@ -3,12 +3,18 @@
 
 int main(){
 
-    float item1 = 10.99;
-    float item2 = 20.99;
-    float item3 = 100.99;
+    int age;
+    char name[25];
 
-    printf("Price : $%8.2f\n",item1);
-    printf("Price : $%8.2f\n",item2);
-    printf("Price : $%8.2f\n",item3);
+    printf("Enter Your Name (max 25 char) : ");
+    scanf("%s", &name);
+    
+    printf("Enter Your Age : ");
+    scanf("%d", &age);
+
+    printf("Your Name is %s and", name);
+    printf("You Are %d Year Old" , age);
+
+    
     return 0;
 }

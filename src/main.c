@@ -8,11 +8,7 @@ int main(){
     printf("Enter Your age : ");
     scanf("%i",&age);
 
-    if (age < 18){
-        printf("You cannot sign in soory");
-    } else{
-        printf("Welcome");
-    }
+    (age > 18) ? printf("Welcome") : printf("You cannot signin");
     
     return 0;
 }

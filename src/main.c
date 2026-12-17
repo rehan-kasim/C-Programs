@@ -5,11 +5,11 @@ int main(){
 
     int num = 0;
 
-    while (num < 10){
-        printf("%d\n",num);
+    do{
+        printf("%d",num);
         num++;
     }
-
+    while(num > 10);
     printf("Timer finished");
     
     return 0;

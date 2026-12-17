@@ -3,15 +3,16 @@
 
 int main(){
 
-    const double PI = 3.14159;
-    double radius;
+    int age;
 
-    printf("Enter the Radius Of The Circle : ");
-    scanf_s("%lf",&radius);
-    
-    double circumference = radius * 2 * PI;
+    printf("Enter Your age : ");
+    scanf("%i",&age);
 
-    printf("The Circumference of the Circle With Radius %.2lf is %.2lf",radius,circumference);
+    if (age < 18){
+        printf("You cannot sign in soory");
+    } else{
+        printf("Welcome");
+    }
     
     return 0;
 }

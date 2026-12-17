@@ -3,14 +3,11 @@
 
 int main(){
 
-    int num = 0;
+    int i = 0;
 
-    do{
-        printf("%d",num);
-        num++;
+    for(i = 0; i < 11; i++){
+        printf("%d\n",i);
     }
-    while(num > 10);
-    printf("Timer finished");
     
     return 0;
 }

@@ -3,12 +3,14 @@
 
 int main(){
 
-    int age;
+    int num = 0;
 
-    printf("Enter Your age : ");
-    scanf("%i",&age);
+    while (num < 10){
+        printf("%d\n",num);
+        num++;
+    }
 
-    (age > 18) ? printf("Welcome") : printf("You cannot signin");
+    printf("Timer finished");
     
     return 0;
 }

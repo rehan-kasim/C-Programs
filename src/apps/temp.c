@@ -13,7 +13,7 @@ int main(){
 
     if (unit == 'C') {
         printf("\nEnter The Temperature in Celcius : ");
-        scanf("%f",&temp);
+        scanf("%f",&temp); 
 
         temp = (temp * 9 / 5) + 32;
 
